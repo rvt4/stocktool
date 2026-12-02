@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T02:33:33.108Z",
+ "generatedAt": "2026-12-02T18:56:29.906Z",
  "snapshots": 2,
  "firstSnapshot": "2026-11-13",
  "note": "error = actual reported revenue / forecast - 1. Positive = the model forecast too LOW (company grew faster). Based on monthly snapshots compared once the forecast year has been reported.",
@@ -298,7 +298,7 @@
    "this year": {
     "n": 24,
     "medianError": -0.017582102898733964,
-    "meanErrorClipped": -0.01927215882445624,
+    "meanErrorClipped": -0.019271209243906812,
     "shareTooHigh": 0.5833333333333334,
     "suggestedTrim": null
    }
@@ -344,7 +344,7 @@
     "asOf": "2026-11-13",
     "horizon": "this year",
     "fy": 2026,
-    "error": -0.08403927070851014
+    "error": -0.0839931547743864
    },
    {
     "ticker": "UGI",
@@ -365,7 +365,7 @@
     "asOf": "2026-11-13",
     "horizon": "this year",
     "fy": 2026,
-    "error": -0.06673704447247097
+    "error": -0.06676254142229576
    },
    {
     "ticker": "SMG",
@@ -412,12 +412,12 @@
   ],
   "revisions90dToday": {
    "thisYear": {
-    "n": 850,
-    "median": 0.010459342825033247
+    "n": 852,
+    "median": 0.01052675488501087
    },
    "nextYear": {
     "n": 872,
-    "median": 0.00351278788083198
+    "median": 0.003376447949394845
    }
   },
   "revisionHistory": [
@@ -435,12 +435,12 @@
    {
     "asOf": "2026-12-02",
     "thisYear": {
-     "n": 850,
-     "median": 0.010459342825033247
+     "n": 852,
+     "median": 0.01052675488501087
     },
     "nextYear": {
      "n": 872,
-     "median": 0.00351278788083198
+     "median": 0.003376447949394845
     }
    }
   ]
