@@ -1,15 +1,21 @@
 {
- "generatedAt": "2026-12-08T18:35:41.899Z",
+ "generatedAt": "2026-12-09T21:05:37.851Z",
  "snapshots": 2,
  "firstSnapshot": "2026-11-13",
  "note": "error = actual reported revenue / forecast - 1. Positive = the model forecast too LOW (company grew faster). Based on monthly snapshots compared once the forecast year has been reported.",
- "observations": 31,
+ "observations": 33,
  "byHorizon": {
   "year 1": {
    "n": 31,
    "meanError": 0.0070149402662570024,
    "medianError": 0.0015140121120722494,
    "shareTooLow": 0.5161290322580645
+  },
+  "year 2": {
+   "n": 2,
+   "meanError": -0.04653096968803194,
+   "medianError": -0.04653096968803194,
+   "shareTooLow": 0
   }
  },
  "byForecastGrowth": {
@@ -42,14 +48,20 @@
    "meanError": 0.10025447958916711,
    "medianError": 0.10025447958916711,
    "shareTooLow": 1
+  },
+  "year 2 · 0-10%": {
+   "n": 2,
+   "meanError": -0.04653096968803194,
+   "medianError": -0.04653096968803194,
+   "shareTooLow": 0
   }
  },
  "byEvidence": {
   "neither": {
-   "n": 21,
-   "meanError": 0.008875213635720858,
-   "medianError": -0.003668441005515777,
-   "shareTooLow": 0.47619047619047616
+   "n": 23,
+   "meanError": 0.004057284651046701,
+   "medianError": -0.004215393101629328,
+   "shareTooLow": 0.43478260869565216
   },
   "backlog only": {
    "n": 10,
@@ -60,10 +72,10 @@
  },
  "bySector": {
   "Technology": {
-   "n": 7,
-   "meanError": 0.06352127256632376,
-   "medianError": 0.03506771453638757,
-   "shareTooLow": 0.8571428571428571
+   "n": 9,
+   "meanError": 0.03906521873202248,
+   "medianError": 0.03130070759690495,
+   "shareTooLow": 0.6666666666666666
   },
   "Communication Services": {
    "n": 1,
@@ -179,6 +191,20 @@
    "error": -0.05153068994582932
   },
   {
+   "ticker": "DOX",
+   "asOf": "2026-11-13",
+   "horizon": 2,
+   "forecastGrowth": 0.04159242540592505,
+   "error": -0.04653096968803194
+  },
+  {
+   "ticker": "DOX",
+   "asOf": "2026-12-01",
+   "horizon": 2,
+   "forecastGrowth": 0.04159242540592505,
+   "error": -0.04653096968803194
+  },
+  {
    "ticker": "APD",
    "asOf": "2026-11-13",
    "horizon": 1,
@@ -275,35 +301,42 @@
    "horizon": 1,
    "forecastGrowth": 0.06381331421221095,
    "error": -0.012991037982394649
-  },
-  {
-   "ticker": "DIS",
-   "asOf": "2026-11-13",
-   "horizon": 1,
-   "forecastGrowth": 0.06997749198167749,
-   "error": 0.012979721389786869
-  },
-  {
-   "ticker": "TSN",
-   "asOf": "2026-11-13",
-   "horizon": 1,
-   "forecastGrowth": 0.025804883145984912,
-   "error": 0.010263187361082782
   }
  ],
  "consensusEps": {
   "note": "error = actual EPS (analyst basis) / saved consensus - 1. Negative = analysts too optimistic. suggestedTrim needs 150+ observations; compare with CONSENSUS_TRIM in engine/simple-path.js ([this year, next year, ...]).",
-  "observations": 28,
+  "observations": 30,
   "byHorizon": {
    "this year": {
     "n": 28,
-    "medianError": -0.017582102898733964,
-    "meanErrorClipped": -0.01672760697760888,
+    "medianError": -0.01758422017039568,
+    "meanErrorClipped": -0.01672128837647996,
     "shareTooHigh": 0.5714285714285714,
+    "suggestedTrim": null
+   },
+   "next year": {
+    "n": 2,
+    "medianError": 0.21115222215661733,
+    "meanErrorClipped": 0.21115222215661733,
+    "shareTooHigh": 0,
     "suggestedTrim": null
    }
   },
   "worstMisses": [
+   {
+    "ticker": "DOX",
+    "asOf": "2026-11-13",
+    "horizon": "next year",
+    "fy": 2026,
+    "error": 0.21115222215661733
+   },
+   {
+    "ticker": "DOX",
+    "asOf": "2026-12-01",
+    "horizon": "next year",
+    "fy": 2026,
+    "error": 0.21115222215661733
+   },
    {
     "ticker": "SANM",
     "asOf": "2026-11-13",
@@ -323,7 +356,7 @@
     "asOf": "2026-11-13",
     "horizon": "this year",
     "fy": 2026,
-    "error": -0.12763960687271303
+    "error": -0.12764128174468825
    },
    {
     "ticker": "POWL",
@@ -337,7 +370,7 @@
     "asOf": "2026-11-13",
     "horizon": "this year",
     "fy": 2026,
-    "error": -0.08684138434846123
+    "error": -0.08688004375897374
    },
    {
     "ticker": "COR",
@@ -386,7 +419,7 @@
     "asOf": "2026-11-13",
     "horizon": "this year",
     "fy": 2026,
-    "error": -0.040458592429852724
+    "error": -0.04043678801885142
    },
    {
     "ticker": "BDX",
@@ -394,30 +427,16 @@
     "horizon": "this year",
     "fy": 2026,
     "error": -0.038975229592623006
-   },
-   {
-    "ticker": "WWD",
-    "asOf": "2026-11-13",
-    "horizon": "this year",
-    "fy": 2026,
-    "error": 0.03177700354573587
-   },
-   {
-    "ticker": "HRL",
-    "asOf": "2026-12-01",
-    "horizon": "this year",
-    "fy": 2026,
-    "error": -0.028869627567484124
    }
   ],
   "revisions90dToday": {
    "thisYear": {
-    "n": 850,
-    "median": 0.010603245805093309
+    "n": 849,
+    "median": 0.010602631799513818
    },
    "nextYear": {
-    "n": 870,
-    "median": 0.003041008975667281
+    "n": 869,
+    "median": 0.002876231270452445
    }
   },
   "revisionHistory": [
@@ -433,14 +452,14 @@
     }
    },
    {
-    "asOf": "2026-12-08",
+    "asOf": "2026-12-09",
     "thisYear": {
-     "n": 850,
-     "median": 0.010603245805093309
+     "n": 849,
+     "median": 0.010602631799513818
     },
     "nextYear": {
-     "n": 870,
-     "median": 0.003041008975667281
+     "n": 869,
+     "median": 0.002876231270452445
     }
    }
   ]
