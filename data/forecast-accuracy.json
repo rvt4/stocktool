@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-10T15:42:33.082Z",
+ "generatedAt": "2026-12-10T22:55:02.271Z",
  "snapshots": 2,
  "firstSnapshot": "2026-11-13",
  "note": "error = actual reported revenue / forecast - 1. Positive = the model forecast too LOW (company grew faster). Based on monthly snapshots compared once the forecast year has been reported.",
- "observations": 33,
+ "observations": 35,
  "byHorizon": {
   "year 1": {
-   "n": 31,
-   "meanError": 0.0070149402662570024,
-   "medianError": 0.0015140121120722494,
-   "shareTooLow": 0.5161290322580645
+   "n": 33,
+   "meanError": 0.006066309801844702,
+   "medianError": -0.003668441005515777,
+   "shareTooLow": 0.48484848484848486
   },
   "year 2": {
    "n": 2,
@@ -26,10 +26,10 @@
    "shareTooLow": 1
   },
   "year 1 · 0-10%": {
-   "n": 18,
-   "meanError": -0.02270936714226058,
-   "medianError": -0.008603215542011988,
-   "shareTooLow": 0.3888888888888889
+   "n": 20,
+   "meanError": -0.021302176667689115,
+   "medianError": -0.008637462396545947,
+   "shareTooLow": 0.35
   },
   "year 1 · <0%": {
    "n": 3,
@@ -58,10 +58,10 @@
  },
  "byEvidence": {
   "neither": {
-   "n": 23,
-   "meanError": 0.004057284651046701,
-   "medianError": -0.004215393101629328,
-   "shareTooLow": 0.43478260869565216
+   "n": 25,
+   "meanError": 0.0030417048872392895,
+   "medianError": -0.004361273448517777,
+   "shareTooLow": 0.4
   },
   "backlog only": {
    "n": 10,
@@ -90,9 +90,9 @@
    "shareTooLow": 0.5
   },
   "Healthcare": {
-   "n": 2,
-   "meanError": -0.07196109101052339,
-   "medianError": -0.07196109101052339,
+   "n": 4,
+   "meanError": -0.04029927670353467,
+   "medianError": -0.010814250189470298,
    "shareTooLow": 0
   },
   "Consumer Discretionary": {
@@ -305,13 +305,13 @@
  ],
  "consensusEps": {
   "note": "error = actual EPS (analyst basis) / saved consensus - 1. Negative = analysts too optimistic. suggestedTrim needs 150+ observations; compare with CONSENSUS_TRIM in engine/simple-path.js ([this year, next year, ...]).",
-  "observations": 30,
+  "observations": 32,
   "byHorizon": {
    "this year": {
-    "n": 28,
-    "medianError": -0.01758422017039568,
-    "meanErrorClipped": -0.016725142162386707,
-    "shareTooHigh": 0.5714285714285714,
+    "n": 30,
+    "medianError": -0.009255824389168,
+    "meanErrorClipped": -0.015467198341551596,
+    "shareTooHigh": 0.5333333333333333,
     "suggestedTrim": null
    },
    "next year": {
