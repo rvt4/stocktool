@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-13T21:51:38.151Z",
+ "generatedAt": "2026-12-15T01:54:30.273Z",
  "snapshots": 2,
  "firstSnapshot": "2026-11-13",
  "note": "error = actual reported revenue / forecast - 1. Positive = the model forecast too LOW (company grew faster). Based on monthly snapshots compared once the forecast year has been reported.",
- "observations": 39,
+ "observations": 41,
  "byHorizon": {
   "year 1": {
-   "n": 37,
-   "meanError": 0.0037068428102801057,
-   "medianError": -0.003668441005515777,
-   "shareTooLow": 0.4864864864864865
+   "n": 39,
+   "meanError": 0.007435826465064477,
+   "medianError": 0.0015140121120722494,
+   "shareTooLow": 0.5128205128205128
   },
   "year 2": {
    "n": 2,
@@ -32,8 +32,8 @@
    "shareTooLow": 0.35
   },
   "year 1 · 20-30%": {
-   "n": 3,
-   "meanError": 0.07332948531848738,
+   "n": 5,
+   "meanError": 0.07456650082252256,
    "medianError": 0.05986698818314751,
    "shareTooLow": 1
   },
@@ -64,18 +64,18 @@
    "shareTooLow": 0.37037037037037035
   },
   "backlog only": {
-   "n": 12,
-   "meanError": 0.01256813652251034,
-   "medianError": 0.030084842434255687,
-   "shareTooLow": 0.6666666666666666
+   "n": 14,
+   "meanError": 0.021690120459091054,
+   "medianError": 0.03888068648399934,
+   "shareTooLow": 0.7142857142857143
   }
  },
  "bySector": {
   "Technology": {
-   "n": 13,
-   "meanError": 0.022196302239053164,
-   "medianError": 0.03130070759690495,
-   "shareTooLow": 0.6153846153846154
+   "n": 15,
+   "meanError": 0.029426398484322786,
+   "medianError": 0.03506771453638757,
+   "shareTooLow": 0.6666666666666666
   },
   "Communication Services": {
    "n": 1,
@@ -163,6 +163,13 @@
    "error": 0.10074908002599492
   },
   {
+   "ticker": "HPE",
+   "asOf": "2026-12-01",
+   "horizon": 1,
+   "forecastGrowth": 0.2386155856896935,
+   "error": 0.10027033849857703
+  },
+  {
    "ticker": "IESC",
    "asOf": "2026-11-13",
    "horizon": 1,
@@ -210,6 +217,13 @@
    "horizon": 1,
    "forecastGrowth": 0.27921581981167326,
    "error": 0.05986698818314751
+  },
+  {
+   "ticker": "HPE",
+   "asOf": "2026-11-13",
+   "horizon": 1,
+   "forecastGrowth": 0.29474256978969343,
+   "error": 0.052573709658573664
   },
   {
    "ticker": "TFSL",
@@ -287,31 +301,17 @@
    "horizon": 1,
    "forecastGrowth": 0.18715960362161604,
    "error": 0.028868977271606422
-  },
-  {
-   "ticker": "NFG",
-   "asOf": "2026-11-13",
-   "horizon": 1,
-   "forecastGrowth": 0.13441087697720427,
-   "error": -0.02649152373744701
-  },
-  {
-   "ticker": "ATO",
-   "asOf": "2026-11-13",
-   "horizon": 1,
-   "forecastGrowth": 0.08416264590910655,
-   "error": -0.023202532800379094
   }
  ],
  "consensusEps": {
   "note": "error = actual EPS (analyst basis) / saved consensus - 1. Negative = analysts too optimistic. suggestedTrim needs 150+ observations; compare with CONSENSUS_TRIM in engine/simple-path.js ([this year, next year, ...]).",
-  "observations": 36,
+  "observations": 38,
   "byHorizon": {
    "this year": {
-    "n": 34,
+    "n": 36,
     "medianError": -0.02006613177557881,
-    "meanErrorClipped": -0.04894221246819585,
-    "shareTooHigh": 0.5882352941176471,
+    "meanErrorClipped": -0.051788721015876636,
+    "shareTooHigh": 0.5833333333333334,
     "suggestedTrim": null
    },
    "next year": {
@@ -328,28 +328,35 @@
     "asOf": "2026-11-13",
     "horizon": "this year",
     "fy": 2026,
-    "error": -0.6315747289583038
+    "error": -0.6315746714681306
    },
    {
     "ticker": "CIEN",
     "asOf": "2026-12-01",
     "horizon": "this year",
     "fy": 2026,
-    "error": -0.6315747289583038
+    "error": -0.6315746714681306
    },
    {
     "ticker": "AMAT",
     "asOf": "2026-12-01",
     "horizon": "this year",
     "fy": 2026,
-    "error": -0.3314446932777947
+    "error": -0.3314543414056872
    },
    {
     "ticker": "AMAT",
     "asOf": "2026-11-13",
     "horizon": "this year",
     "fy": 2026,
-    "error": -0.31701315609049985
+    "error": -0.3170230124843578
+   },
+   {
+    "ticker": "HPE",
+    "asOf": "2026-12-01",
+    "horizon": "this year",
+    "fy": 2026,
+    "error": -0.23658642633104543
    },
    {
     "ticker": "DOX",
@@ -420,23 +427,16 @@
     "horizon": "this year",
     "fy": 2026,
     "error": -0.06705550762155044
-   },
-   {
-    "ticker": "ATO",
-    "asOf": "2026-11-13",
-    "horizon": "this year",
-    "fy": 2026,
-    "error": -0.06672622384819227
    }
   ],
   "revisions90dToday": {
    "thisYear": {
-    "n": 849,
-    "median": 0.010546176872554991
+    "n": 852,
+    "median": 0.010655231515970809
    },
    "nextYear": {
-    "n": 869,
-    "median": 0.0031753780295760148
+    "n": 872,
+    "median": 0.003266815196651618
    }
   },
   "revisionHistory": [
@@ -452,14 +452,14 @@
     }
    },
    {
-    "asOf": "2026-12-13",
+    "asOf": "2026-12-15",
     "thisYear": {
-     "n": 849,
-     "median": 0.010546176872554991
+     "n": 852,
+     "median": 0.010655231515970809
     },
     "nextYear": {
-     "n": 869,
-     "median": 0.0031753780295760148
+     "n": 872,
+     "median": 0.003266815196651618
     }
    }
   ]
