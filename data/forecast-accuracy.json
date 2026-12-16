@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T02:48:51.758Z",
+ "generatedAt": "2026-12-16T17:39:49.931Z",
  "snapshots": 2,
  "firstSnapshot": "2026-11-13",
  "note": "error = actual reported revenue / forecast - 1. Positive = the model forecast too LOW (company grew faster). Based on monthly snapshots compared once the forecast year has been reported.",
@@ -310,7 +310,7 @@
    "this year": {
     "n": 36,
     "medianError": -0.02007561935273061,
-    "meanErrorClipped": -0.051791071562437965,
+    "meanErrorClipped": -0.05178419235031353,
     "shareTooHigh": 0.5833333333333334,
     "suggestedTrim": null
    },
@@ -384,7 +384,7 @@
     "asOf": "2026-11-13",
     "horizon": "this year",
     "fy": 2026,
-    "error": 0.14840856128732605
+    "error": 0.14850959706537536
    },
    {
     "ticker": "RJF",
@@ -426,7 +426,7 @@
     "asOf": "2026-11-13",
     "horizon": "this year",
     "fy": 2026,
-    "error": -0.06705550762155044
+    "error": -0.06699552311128454
    }
   ],
   "revisions90dToday": {
@@ -435,8 +435,8 @@
     "median": 0.010697757653443496
    },
    "nextYear": {
-    "n": 873,
-    "median": 0.002876917015440128
+    "n": 874,
+    "median": 0.0028616612710632428
    }
   },
   "revisionHistory": [
@@ -458,8 +458,8 @@
      "median": 0.010697757653443496
     },
     "nextYear": {
-     "n": 873,
-     "median": 0.002876917015440128
+     "n": 874,
+     "median": 0.0028616612710632428
     }
    }
   ]
