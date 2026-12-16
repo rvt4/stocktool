@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T01:54:30.273Z",
+ "generatedAt": "2026-12-16T02:48:51.758Z",
  "snapshots": 2,
  "firstSnapshot": "2026-11-13",
  "note": "error = actual reported revenue / forecast - 1. Positive = the model forecast too LOW (company grew faster). Based on monthly snapshots compared once the forecast year has been reported.",
@@ -7,7 +7,7 @@
  "byHorizon": {
   "year 1": {
    "n": 39,
-   "meanError": 0.007435826465064477,
+   "meanError": 0.007435826465064483,
    "medianError": 0.0015140121120722494,
    "shareTooLow": 0.5128205128205128
   },
@@ -27,8 +27,8 @@
   },
   "year 1 · 0-10%": {
    "n": 20,
-   "meanError": -0.021302176667689115,
-   "medianError": -0.008637462396545947,
+   "meanError": -0.021302176667689104,
+   "medianError": -0.008637462396545836,
    "shareTooLow": 0.35
   },
   "year 1 · 20-30%": {
@@ -59,8 +59,8 @@
  "byEvidence": {
   "neither": {
    "n": 27,
-   "meanError": -0.00395282939503052,
-   "medianError": -0.008637462396545947,
+   "meanError": -0.0039528293950305115,
+   "medianError": -0.008637462396545836,
    "shareTooLow": 0.37037037037037035
   },
   "backlog only": {
@@ -91,8 +91,8 @@
   },
   "Healthcare": {
    "n": 4,
-   "meanError": -0.04029927670353467,
-   "medianError": -0.010814250189470298,
+   "meanError": -0.040299276703534614,
+   "medianError": -0.010814250189470243,
    "shareTooLow": 0
   },
   "Consumer Discretionary": {
@@ -309,8 +309,8 @@
   "byHorizon": {
    "this year": {
     "n": 36,
-    "medianError": -0.02006613177557881,
-    "meanErrorClipped": -0.051788721015876636,
+    "medianError": -0.02007561935273061,
+    "meanErrorClipped": -0.051791071562437965,
     "shareTooHigh": 0.5833333333333334,
     "suggestedTrim": null
    },
@@ -328,14 +328,14 @@
     "asOf": "2026-11-13",
     "horizon": "this year",
     "fy": 2026,
-    "error": -0.6315746714681306
+    "error": -0.6315715006136581
    },
    {
     "ticker": "CIEN",
     "asOf": "2026-12-01",
     "horizon": "this year",
     "fy": 2026,
-    "error": -0.6315746714681306
+    "error": -0.6315715006136581
    },
    {
     "ticker": "AMAT",
@@ -431,12 +431,12 @@
   ],
   "revisions90dToday": {
    "thisYear": {
-    "n": 852,
-    "median": 0.010655231515970809
+    "n": 853,
+    "median": 0.010697757653443496
    },
    "nextYear": {
-    "n": 872,
-    "median": 0.003266815196651618
+    "n": 873,
+    "median": 0.002876917015440128
    }
   },
   "revisionHistory": [
@@ -452,14 +452,14 @@
     }
    },
    {
-    "asOf": "2026-12-15",
+    "asOf": "2026-12-16",
     "thisYear": {
-     "n": 852,
-     "median": 0.010655231515970809
+     "n": 853,
+     "median": 0.010697757653443496
     },
     "nextYear": {
-     "n": 872,
-     "median": 0.003266815196651618
+     "n": 873,
+     "median": 0.002876917015440128
     }
    }
   ]
