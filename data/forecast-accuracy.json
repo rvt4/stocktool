@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T12:24:01.956Z",
+ "generatedAt": "2026-12-20T12:35:55.148Z",
  "snapshots": 2,
  "firstSnapshot": "2026-11-13",
  "note": "error = actual reported revenue / forecast - 1. Positive = the model forecast too LOW (company grew faster). Based on monthly snapshots compared once the forecast year has been reported.",
@@ -310,7 +310,7 @@
    "this year": {
     "n": 52,
     "medianError": 0.0033405572270159833,
-    "meanErrorClipped": -0.03708899105090155,
+    "meanErrorClipped": -0.03709054184731868,
     "shareTooHigh": 0.46153846153846156,
     "suggestedTrim": null
    },
@@ -436,7 +436,7 @@
    },
    "nextYear": {
     "n": 877,
-    "median": 0.0025451418231412504
+    "median": 0.0028464055266863575
    }
   },
   "revisionHistory": [
@@ -452,14 +452,14 @@
     }
    },
    {
-    "asOf": "2026-12-19",
+    "asOf": "2026-12-20",
     "thisYear": {
      "n": 856,
      "median": 0.010800634554011923
     },
     "nextYear": {
      "n": 877,
-     "median": 0.0025451418231412504
+     "median": 0.0028464055266863575
     }
    }
   ]
