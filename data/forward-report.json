@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-31T14:53:13.671Z",
+ "generatedAt": "2027-01-01T15:25:02.343Z",
  "strategy": "C-v4",
- "snapshots": 2,
+ "snapshots": 3,
  "firstSnapshot": "2026-11-16",
  "readMe": "Out-of-sample check of the frozen strategy. excess = buy list equal-weight price return minus SPY over the same dates. Nothing here was used to tune the rules.",
  "summary12m": null,
