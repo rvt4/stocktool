@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T15:25:02.348Z",
+ "generatedAt": "2027-01-02T14:04:33.364Z",
  "snapshots": 3,
  "firstSnapshot": "2026-11-13",
  "note": "error = actual reported revenue / forecast - 1. Positive = the model forecast too LOW (company grew faster). Based on monthly snapshots compared once the forecast year has been reported.",
@@ -432,7 +432,7 @@
   "revisions90dToday": {
    "thisYear": {
     "n": 858,
-    "median": 0.01063774671256712
+    "median": 0.010579853521291316
    },
    "nextYear": {
     "n": 878,
@@ -463,10 +463,10 @@
     }
    },
    {
-    "asOf": "2027-01-01",
+    "asOf": "2027-01-02",
     "thisYear": {
      "n": 858,
-     "median": 0.01063774671256712
+     "median": 0.010579853521291316
     },
     "nextYear": {
      "n": 878,
